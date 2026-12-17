@@ -185,6 +185,31 @@ h3 { font-size: 1.7rem; }
   margin: 0;
 }
 
+#events {
+  border-top: 1px solid;
+}
+
+.events-copy {
+  max-width: 52rem;
+}
+
+.events-copy h2 {
+  margin-bottom: 1.25rem;
+}
+
+.events-copy p {
+  max-width: 48rem;
+  font-size: 1.05rem;
+}
+
+.eyebrow {
+  margin: 0 0 .75rem;
+  color: #ac3915;
+  font: bold .82rem/1.2 monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
 @media (max-width: 48rem) {
   #network, ol, .people-grid { grid-template-columns: 1fr; gap: 2rem; }
   h1 span { font-size: 28vw; }

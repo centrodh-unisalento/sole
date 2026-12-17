@@ -103,10 +103,93 @@ li::before {
 
 h3 { font-size: 1.7rem; }
 
+#people {
+  border-top: 1px solid;
+}
+
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem 2rem;
+  margin-top: 2.5rem;
+}
+
+.person {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  border-top: var(--rule);
+  padding-top: 1.25rem;
+}
+
+.portrait {
+  aspect-ratio: 4 / 5;
+  display: grid;
+  place-items: end start;
+  padding: .8rem;
+  background: #ded7c7;
+  border: 1px solid #172e4740;
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+.portrait::before {
+  content: "";
+  width: 55%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #172e47;
+  position: absolute;
+  left: 22.5%;
+  top: 18%;
+  opacity: .14;
+}
+
+.portrait span {
+  position: relative;
+  z-index: 1;
+  font: bold 2.3rem Georgia, serif;
+  letter-spacing: -.06em;
+}
+
+.portrait-paolo { background: #b9c6b1; }
+.portrait-claudio { background: #d3bda8; }
+.portrait-davide { background: #aab9c8; }
+.portrait-luca { background: #d1c18f; }
+.portrait-sara { background: #c7b1ba; }
+.portrait-antonio { background: #aebcb2; }
+
+.person-copy h3 {
+  font-size: 1.55rem;
+  margin-bottom: .15rem;
+}
+
+.person-copy h3 a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
+.affiliation {
+  margin: .15rem 0 .8rem;
+  color: #ac3915;
+  font-size: .82rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.person-copy p:last-child {
+  font-size: .95rem;
+  margin: 0;
+}
+
 @media (max-width: 48rem) {
-  #network, ol { grid-template-columns: 1fr; gap: 2rem; }
+  #network, ol, .people-grid { grid-template-columns: 1fr; gap: 2rem; }
   h1 span { font-size: 28vw; }
   svg { width: min(85%, 21rem); justify-self: center; }
   header { font-size: .8rem; }
   .brand { font-size: 1.15rem; }
+  .person { grid-template-columns: 7.5rem 1fr; }
 }
